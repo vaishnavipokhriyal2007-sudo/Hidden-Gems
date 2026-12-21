@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" preserveAspectRatio="none">
+  <defs>
+    <pattern id="blocks" width="82" height="67" patternUnits="userSpaceOnUse" patternTransform="rotate(-13)">
+      <rect width="82" height="67" fill="#f3e9d9"/>
+      <path d="M0 12H82M0 42H82M14 0V67M55 0V67" fill="none" stroke="#fffaf0" stroke-width="5"/>
+      <path d="M19 18h30v18H19zM60 17h16v19H60zM19 48h30v13H19z" fill="#eadfce"/>
+    </pattern>
+  </defs>
+  <rect width="1000" height="1000" fill="url(#blocks)"/>
+  <path d="M650 -40C610 100 740 170 700 280S650 440 710 530 850 650 820 760 750 900 785 1040" fill="none" stroke="#c0dce2" stroke-width="40"/>
+  <g fill="#ccdfc4" stroke="#bdcfb6" stroke-width="2">
+    <path d="M100 560l160-60 80 65-60 145-160 20z"/>
+    <path d="M380 480l95-20 34 54-78 41z"/>
+    <path d="M320 735l145-50 30 70-110 82-60-34z"/>
+    <path d="M175 220l90-50 75 35-40 82-104 10z"/>
+    <path d="M505 270l70-30 35 60-65 38z"/>
+  </g>
+  <g fill="none" stroke="#d9c5ad" stroke-width="14" stroke-linecap="round">
+    <path d="M-20 390Q210 330 410 390T710 360L1020 270"/>
+    <path d="M90 1010Q250 790 395 635T570 290L530 -20"/>
+    <path d="M-20 750Q210 650 420 610T780 500L1020 450"/>
+    <path d="M180 -20Q300 160 430 240T660 590L910 1020"/>
+  </g>
+  <g fill="none" stroke="#fff8e9" stroke-width="9" stroke-linecap="round">
+    <path d="M-20 390Q210 330 410 390T710 360L1020 270"/>
+    <path d="M90 1010Q250 790 395 635T570 290L530 -20"/>
+    <path d="M-20 750Q210 650 420 610T780 500L1020 450"/>
+    <path d="M180 -20Q300 160 430 240T660 590L910 1020"/>
+  </g>
+  <g fill="#736b61" font-family="Arial,sans-serif" font-size="17" font-weight="600" text-anchor="middle" paint-order="stroke" stroke="#f8f1e6" stroke-width="4">
+    <text x="510" y="330">Central Delhi</text><text x="285" y="415">Delhi Ridge</text>
+    <text x="445" y="545">Lodhi Garden</text><text x="410" y="690">Hauz Khas</text>
+    <text x="290" y="805">Mehrauli</text><text x="560" y="620">Nizamuddin</text>
+    <text x="485" y="170">North Delhi</text><text x="830" y="425">Yamuna</text>
+  </g>
+</svg>
